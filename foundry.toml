@@ -1,9 +1,10 @@
 [profile.default]
 src = 'src'
+script = 'scripts'
 test = 'tests'
 out = 'out'
 libs = ['lib']
-fs_permissions = [{ access = "read", path = "tests/mocks/JsonBindings.sol" }]
+fs_permissions = [{ access = "read", path = "tests/mocks/JsonBindings.sol" }, { access = "read", path = "out/" }]
 skip = ["tests/mocks/JsonBindings.sol"]
 solc_version = "0.8.28"
 evm_version = "cancun"
@@ -71,6 +72,9 @@ zkevm = "${RPC_ZKEVM}"
 gnosis = "${RPC_GNOSIS}"
 bnb = "${RPC_BNB}"
 celo = "${RPC_CELO}"
+# testnets
+sepolia = "${RPC_SEPOLIA}"
+polygon_amoy = "${RPC_POLYGON_AMOY}"
 
 [etherscan]
 mainnet = { key = "${ETHERSCAN_API_KEY_MAINNET}", chainId = 1 }
@@ -85,3 +89,6 @@ zkevm = { key = "${ETHERSCAN_API_KEY_ZKEVM}", chainId = 1101 }
 gnosis = { key = "${ETHERSCAN_API_KEY_GNOSIS}", chainId = 100 }
 bnb = { key = "${ETHERSCAN_API_KEY_BNB}", chainId = 56 }
 celo = { key = "${ETHERSCAN_API_KEY_CELO}", chainId = 42220 }
+# testnets
+sepolia = { key = "${ETHERSCAN_API_KEY_SEPOLIA}",    chainId = 11155111 }
+polygon_amoy = { key = "${ETHERSCAN_API_KEY_POLYGON_AMOY}", chainId = 80002 }

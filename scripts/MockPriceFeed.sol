@@ -37,6 +37,11 @@ contract MockPriceFeed is IPriceFeed {
   
 
   /// @inheritdoc IPriceFeed
+  function decimals() external view override returns (uint8) {
+    return DECIMAL_BASE;
+  }
+
+  /// @inheritdoc IPriceFeed
   function description() external pure override returns (string memory) {
     return 'MockPriceFeed';
   }
